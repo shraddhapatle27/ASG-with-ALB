@@ -109,7 +109,7 @@ Create three target groups:
 
 Attach each Auto Scaling Group to its respective target group:
 
-* Home ASG → Home Target Group
+* Home ASG → Home Target Groups
 
 * Mobile ASG → Mobile Target Group
 
