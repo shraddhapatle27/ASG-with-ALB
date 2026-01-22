@@ -111,7 +111,7 @@ Attach each Auto Scaling Group to its respective target group:
 
 * Home ASG → Home Target Groups
 
-* Mobile ASG → Mobile Target Group
+* Mobile ASG → Mobile Target Groups
 
 * Laptop ASG → Laptop Target Group
 
